@@ -5,7 +5,6 @@
 ![tenna](https://deltarune.wiki/images/Tenna_overworld_podium.png?cb=q01rfs&h=thumb.php&f=Tenna_overworld_podium.png)
 
 rgb(0, 255, 0)
-
 what
 <!--
 **Glumpp1/Glumpp1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
